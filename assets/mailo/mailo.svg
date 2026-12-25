@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
   <title id="title">Maïlo, la mascotte de l’agent mail</title>
-  <desc id="desc">Une enveloppe crème sympathique aux joues corail, au rabat lavande et au timbre étoilé, sur un fond violet doux.</desc>
+  <desc id="desc">Une enveloppe crème sympathique aux grands yeux, à la large bouche, aux joues rose poudré, au rabat lavande et au timbre étoilé, sur un fond violet doux.</desc>
   <rect width="1024" height="1024" fill="#F5F1FF"/>
   <circle cx="512" cy="500" r="370" fill="#ECE5FF"/>
   <circle cx="180" cy="180" r="18" fill="#FFD166"/>
@@ -31,13 +31,13 @@
     <path d="M704 382 L713 402 L734 408 L713 416 L704 438 L695 416 L674 408 L695 402 Z" fill="#FFF8EE"/>
   </g>
 
-  <ellipse cx="332" cy="584" rx="45" ry="24" fill="#FF7A70" opacity="0.72"/>
-  <ellipse cx="692" cy="584" rx="45" ry="24" fill="#FF7A70" opacity="0.72"/>
-  <circle cx="400" cy="500" r="29" fill="#29283D"/>
-  <circle cx="624" cy="500" r="29" fill="#29283D"/>
-  <circle cx="390" cy="489" r="9" fill="#FFFFFF"/>
-  <circle cx="614" cy="489" r="9" fill="#FFFFFF"/>
-  <path d="M468 588 Q512 636 556 588" fill="none" stroke="#29283D" stroke-width="13" stroke-linecap="round"/>
+  <ellipse cx="332" cy="584" rx="45" ry="24" fill="#F4A7C3" opacity="0.82"/>
+  <ellipse cx="692" cy="584" rx="45" ry="24" fill="#F4A7C3" opacity="0.82"/>
+  <circle cx="400" cy="500" r="42" fill="#29283D"/>
+  <circle cx="624" cy="500" r="42" fill="#29283D"/>
+  <circle cx="385" cy="483" r="13" fill="#FFFFFF"/>
+  <circle cx="609" cy="483" r="13" fill="#FFFFFF"/>
+  <path d="M448 580 Q512 700 576 580" fill="none" stroke="#29283D" stroke-width="17" stroke-linecap="round"/>
 
   <g fill="#FF7A70">
     <path d="M176 236 L186 264 L214 274 L186 284 L176 312 L166 284 L138 274 L166 264 Z"/>
