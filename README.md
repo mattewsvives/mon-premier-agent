@@ -8,5 +8,6 @@ Sa mascotte s’appelle **Maïlo**, une petite enveloppe sympathique qui aide à
 
 ![Maïlo, la mascotte de l’agent mail](assets/mailo/mailo.png)
 
+- [Voir la mascotte SVG animée](assets/mailo/mailo-animated.svg) — à ouvrir dans un navigateur
 - [Voir l’image PNG](assets/mailo/mailo.png)
-- [Ouvrir le SVG source](assets/mailo/mailo.svg)
+- [Ouvrir le SVG statique](assets/mailo/mailo.svg)
