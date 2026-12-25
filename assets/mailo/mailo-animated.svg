@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Maïlo animé, la mascotte de l’agent mail</title>
+  <desc id="desc">Maïlo flotte doucement, cligne des yeux, salue de la main et fait scintiller les étincelles. Les animations sont désactivées si le système demande de réduire les animations.</desc>
+  <style>
+    .mailo-float {
+      animation: float 4s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .mailo-shadow {
+      animation: shadow 4s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .eye {
+      animation: blink 5.2s linear infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .wave-arm {
+      animation: wave 4s ease-in-out infinite;
+      transform-box: view-box;
+      transform-origin: 786px 526px;
+    }
+    .sparkle {
+      animation: twinkle 2.4s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .sparkle-delay-1 { animation-delay: -0.8s; }
+    .sparkle-delay-2 { animation-delay: -1.6s; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    @keyframes shadow {
+      0%, 100% { transform: scaleX(1); opacity: 0.10; }
+      50% { transform: scaleX(0.86); opacity: 0.07; }
+    }
+    @keyframes blink {
+      0%, 43%, 47%, 100% { transform: scaleY(1); }
+      45% { transform: scaleY(0.08); }
+    }
+    @keyframes wave {
+      0%, 55%, 100% { transform: rotate(0deg); }
+      65% { transform: rotate(-12deg); }
+      75% { transform: rotate(8deg); }
+      85% { transform: rotate(-8deg); }
+      95% { transform: rotate(0deg); }
+    }
+    @keyframes twinkle {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
+      50% { transform: scale(0.72) rotate(12deg); opacity: 0.55; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mailo-float, .mailo-shadow, .eye, .wave-arm, .sparkle {
+        animation: none !important;
+      }
+    }
+  </style>
+  <rect width="1024" height="1024" fill="#F5F1FF"/>
+  <circle cx="512" cy="500" r="370" fill="#ECE5FF"/>
+  <circle cx="180" cy="180" r="18" fill="#FFD166"/>
+  <circle cx="856" cy="760" r="14" fill="#58C9A5"/>
+  <circle cx="864" cy="272" r="10" fill="#FF7A70"/>
+  <circle cx="164" cy="756" r="11" fill="#A99BFF"/>
+  <ellipse class="mailo-shadow" cx="512" cy="794" rx="250" ry="38" fill="#29283D" opacity="0.10"/>
+
+  <g class="mailo-float">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M238 526 C166 520 142 462 176 414" stroke="#29283D" stroke-width="34"/>
+      <path d="M238 526 C166 520 142 462 176 414" stroke="#FFF8EE" stroke-width="18"/>
+    </g>
+    <circle cx="176" cy="408" r="25" fill="#FFF8EE" stroke="#29283D" stroke-width="12"/>
+
+    <g class="wave-arm">
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M786 526 C858 510 884 448 850 394" stroke="#29283D" stroke-width="34"/>
+        <path d="M786 526 C858 510 884 448 850 394" stroke="#FFF8EE" stroke-width="18"/>
+      </g>
+      <circle cx="850" cy="388" r="25" fill="#FFF8EE" stroke="#29283D" stroke-width="12"/>
+    </g>
+
+    <path d="M278 348 L512 190 L746 348 Z" fill="#A99BFF" stroke="#29283D" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M330 324 L512 224 L694 324" fill="none" stroke="#C9BEFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="210" y="300" width="604" height="450" rx="88" fill="#FFF8EE" stroke="#29283D" stroke-width="14"/>
+    <path d="M244 690 L424 552" fill="none" stroke="#E7DCCB" stroke-width="11" stroke-linecap="round"/>
+    <path d="M780 690 L600 552" fill="none" stroke="#E7DCCB" stroke-width="11" stroke-linecap="round"/>
+
+    <g transform="rotate(7 704 408)">
+      <rect x="658" y="348" width="92" height="120" rx="15" fill="#A99BFF" stroke="#29283D" stroke-width="9"/>
+      <rect x="672" y="362" width="64" height="92" rx="8" fill="none" stroke="#FFF8EE" stroke-width="5" stroke-dasharray="7 7"/>
+      <path d="M704 382 L713 402 L734 408 L713 416 L704 438 L695 416 L674 408 L695 402 Z" fill="#FFF8EE"/>
+    </g>
+
+    <ellipse cx="332" cy="584" rx="45" ry="24" fill="#F4A7C3" opacity="0.82"/>
+    <ellipse cx="692" cy="584" rx="45" ry="24" fill="#F4A7C3" opacity="0.82"/>
+    <g class="eye">
+      <circle cx="400" cy="500" r="42" fill="#29283D"/>
+      <circle cx="385" cy="483" r="13" fill="#FFFFFF"/>
+    </g>
+    <g class="eye">
+      <circle cx="624" cy="500" r="42" fill="#29283D"/>
+      <circle cx="609" cy="483" r="13" fill="#FFFFFF"/>
+    </g>
+    <path d="M448 580 Q512 700 576 580" fill="none" stroke="#29283D" stroke-width="17" stroke-linecap="round"/>
+  </g>
+
+  <g fill="#FF7A70">
+    <path class="sparkle" d="M176 236 L186 264 L214 274 L186 284 L176 312 L166 284 L138 274 L166 264 Z"/>
+  </g>
+  <g fill="#A99BFF">
+    <path class="sparkle sparkle-delay-1" d="M842 202 L851 226 L875 235 L851 244 L842 268 L833 244 L809 235 L833 226 Z"/>
+    <path class="sparkle sparkle-delay-2" d="M872 630 L879 650 L899 657 L879 664 L872 684 L865 664 L845 657 L865 650 Z"/>
+  </g>
+  <g fill="#58C9A5">
+    <path class="sparkle sparkle-delay-2" d="M152 634 L160 656 L182 664 L160 672 L152 694 L144 672 L122 664 L144 656 Z"/>
+  </g>
+</svg>
